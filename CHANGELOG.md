@@ -1,3 +1,8 @@
+### 2026-12-11 / 1.0.2
+
+- fix: Pointed the package entry point to tsconfig.json and removed the missing types entry.
+- chore: Updated development dependencies.
+
 ### 2026-02-07 / 0.2.7
 
 - chore: Only export JSON.
