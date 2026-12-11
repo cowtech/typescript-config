@@ -3,6 +3,14 @@
 - fix: Pointed the package entry point to tsconfig.json and removed the missing types entry.
 - chore: Updated development dependencies.
 
+### 2026-10-02 / 1.0.1
+
+- chore: Updated dependencies.
+
+### 2026-10-02 / 1.0.0
+
+- chore: Updated dependencies.
+
 ### 2026-02-07 / 0.2.7
 
 - chore: Only export JSON.
@@ -43,3 +51,7 @@
 
 - chore: Added CHANGELOG.md.
 - fix: Correct path for tsconfig.json.
+
+### 2025-11-22 / 0.1.0
+
+- feat: Initial commit.
