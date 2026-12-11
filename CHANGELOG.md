@@ -1,3 +1,7 @@
+### 2026-12-11 / 1.0.3
+
+- docs: Restored missing release notes.
+
 ### 2026-12-11 / 1.0.2
 
 - fix: Pointed the package entry point to tsconfig.json and removed the missing types entry.
