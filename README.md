@@ -1,8 +1,5 @@
 # @cowtech/typescript-config
 
-[![Version](https://img.shields.io/npm/v/@cowtech/typescript-config.svg)](https://npm.im/@cowtech/typescript-config)
-[![Dependencies](https://img.shields.io/librariesio/release/npm/@cowtech/typescript-config)](https://libraries.io/npm/@cowtech%2Ftypescript-config)
-
 CowTech TypeScript configuration
 
 https://sw.cowtech.it/typescript-config

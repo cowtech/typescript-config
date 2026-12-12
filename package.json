@@ -26,11 +26,6 @@
   ],
   "type": "module",
   "main": "./tsconfig.json",
-  "publishConfig": {
-    "access": "public",
-    "tag": "latest",
-    "registry": "https://registry.npmjs.org/"
-  },
   "scripts": {
     "build": "json5 -s 2 tsconfig.json5 -o tsconfig.json",
     "format": "prettier -w .",
@@ -46,7 +41,7 @@
     "eslint": "^10.16.0",
     "json5": "^2.2.3",
     "prettier": "^3.10.2",
-    "typescript": "^7.0.2"
+    "typescript": "^6.0.3"
   },
   "engines": {
     "node": ">= 22.21.0"
